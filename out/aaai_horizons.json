@@ -1,0 +1,8 @@
+{
+  "relMAE_chronos2_h2": 0.7282,
+  "relMAE_chronos2_h3": 0.7647,
+  "relMAE_moirai2_h2": 0.7116,
+  "relMAE_moirai2_h3": 0.7521,
+  "relMAE_timesfm25_h2": 0.7219,
+  "relMAE_timesfm25_h3": 0.7725
+}

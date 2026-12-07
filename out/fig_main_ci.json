@@ -1,0 +1,83 @@
+{
+ "naive": {
+  "label": "Naive (last value)",
+  "relMAE": 0.7079,
+  "relMAE_lo": 0.6644,
+  "relMAE_hi": 0.7519,
+  "relCRPS": 0.7667,
+  "relCRPS_lo": 0.7225,
+  "relCRPS_hi": 0.8115
+ },
+ "ses": {
+  "label": "SES (local)",
+  "relMAE": 0.6888,
+  "relMAE_lo": 0.6525,
+  "relMAE_hi": 0.7241,
+  "relCRPS": 0.7074,
+  "relCRPS_lo": 0.67,
+  "relCRPS_hi": 0.7435
+ },
+ "gbm": {
+  "label": "GBM (global)",
+  "relMAE": 0.6928,
+  "relMAE_lo": 0.6596,
+  "relMAE_hi": 0.7267,
+  "relCRPS": 0.6819,
+  "relCRPS_lo": 0.6469,
+  "relCRPS_hi": 0.7179
+ },
+ "chronos": {
+  "label": "Chronos-Bolt small",
+  "relMAE": 0.6732,
+  "relMAE_lo": 0.6393,
+  "relMAE_hi": 0.7063,
+  "relCRPS": 0.6896,
+  "relCRPS_lo": 0.6575,
+  "relCRPS_hi": 0.7214
+ },
+ "chronos_base": {
+  "label": "Chronos-Bolt base",
+  "relMAE": 0.6581,
+  "relMAE_lo": 0.6233,
+  "relMAE_hi": 0.6919,
+  "relCRPS": 0.6743,
+  "relCRPS_lo": 0.6421,
+  "relCRPS_hi": 0.7072
+ },
+ "chronos2": {
+  "label": "Chronos-2",
+  "relMAE": 0.6639,
+  "relMAE_lo": 0.6286,
+  "relMAE_hi": 0.6988,
+  "relCRPS": 0.68,
+  "relCRPS_lo": 0.647,
+  "relCRPS_hi": 0.7126
+ },
+ "moirai2_small": {
+  "label": "Moirai-2",
+  "relMAE": 0.6603,
+  "relMAE_lo": 0.6255,
+  "relMAE_hi": 0.695,
+  "relCRPS": 0.6754,
+  "relCRPS_lo": 0.6412,
+  "relCRPS_hi": 0.7086
+ },
+ "timesfm25": {
+  "label": "TimesFM-2.5",
+  "relMAE": 0.6596,
+  "relMAE_lo": 0.625,
+  "relMAE_hi": 0.6926,
+  "relCRPS": 0.6772,
+  "relCRPS_lo": 0.6443,
+  "relCRPS_hi": 0.7096
+ },
+ "bolt_ft": {
+  "label": "Bolt small, fine-tuned",
+  "relMAE": 0.6527,
+  "relMAE_lo": 0.6176,
+  "relMAE_hi": 0.6853,
+  "relCRPS": 0.6792,
+  "relCRPS_lo": 0.6488,
+  "relCRPS_hi": 0.7093
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "relMAE_moirai11_small": 0.7007,
+  "relCRPS_moirai11_small": 0.7248,
+  "relMAE_moirai11_base": 0.678,
+  "relCRPS_moirai11_base": 0.6989,
+  "relMAE_moirai11_large": 0.6899,
+  "relCRPS_moirai11_large": 0.708,
+  "p_moirai11_small_vs_gbm": 0.878,
+  "p_moirai11_small_vs_theta": 0.988,
+  "p_moirai11_base_vs_gbm": 0.423,
+  "p_moirai11_base_vs_theta": 0.526,
+  "p_moirai11_large_vs_gbm": 0.6605,
+  "p_moirai11_large_vs_theta": 0.856,
+  "p_large_vs_small": 0.0715
+}

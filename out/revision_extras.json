@@ -1,0 +1,72 @@
+{
+  "relMAE_theta": 0.6787158500638097,
+  "relMAE_holt_damped": 0.730869519319036,
+  "relMAE_rwd": 0.7430035739775814,
+  "relMAE_ses": 0.6887837090549175,
+  "relMAE_gbm": 0.6928037644322419,
+  "relMAE_chronos": 0.6731722544369582,
+  "relMAE_chronos_base": 0.6581294813117631,
+  "MASE_clim": 1.5381772905601303,
+  "MASE_naive": 1.0520998760069984,
+  "MASE_ses": 1.0148951896138705,
+  "MASE_gbm": 1.0275862881381685,
+  "MASE_theta": 1.0098482025444138,
+  "MASE_holt_damped": 1.0767335491122503,
+  "MASE_chronos": 1.0103066233886269,
+  "MASE_chronos_base": 0.9857760335663415,
+  "MASE_moirai2_small": 1.0029614656584405,
+  "MASE_timesfm25": 1.001533630649552,
+  "p_series_chronos_base_vs_gbm": 0.0405,
+  "p_year_chronos_base_vs_gbm": 0.0545,
+  "p_cty_year_chronos_base_vs_gbm": 0.002,
+  "p_series_chronos_base_vs_holt": 0.0,
+  "p_series_moirai2_small_vs_gbm": 0.018,
+  "p_year_moirai2_small_vs_gbm": 0.033,
+  "p_cty_year_moirai2_small_vs_gbm": 0.0,
+  "p_series_moirai2_small_vs_holt": 0.0,
+  "p_series_timesfm25_vs_gbm": 0.02,
+  "p_year_timesfm25_vs_gbm": 0.0,
+  "p_cty_year_timesfm25_vs_gbm": 0.0,
+  "p_series_timesfm25_vs_holt": 0.0,
+  "p_series_holt_damped_vs_gbm": 1.0,
+  "p_year_holt_damped_vs_gbm": 1.0,
+  "p_cty_year_holt_damped_vs_gbm": 0.2355,
+  "p_series_holt_damped_vs_holt": 1.0,
+  "p_series_theta_vs_gbm": 0.413,
+  "p_year_theta_vs_gbm": 0.048,
+  "p_cty_year_theta_vs_gbm": 0.0115,
+  "p_series_theta_vs_holt": 0.0,
+  "holm_series_vs_gbm": [
+    [
+      "moirai2_small",
+      0.018,
+      0.05399999999999999
+    ],
+    [
+      "timesfm25",
+      0.02,
+      0.04
+    ],
+    [
+      "chronos_base",
+      0.0405,
+      0.0405
+    ]
+  ],
+  "AUC_ses": 0.7271945814356071,
+  "AUC_gbm": 0.7202236329999677,
+  "AUC_chronos": 0.7388345737569291,
+  "AUC_chronos_base": 0.7416556384769717,
+  "AUCdiff_chronos_vs_ses": {
+    "lo": -0.00331948007653903,
+    "hi": 0.027925458522276587,
+    "p_onesided": 0.064
+  },
+  "AUCdiff_chronos_vs_gbm": {
+    "lo": 0.003678451573138164,
+    "hi": 0.03524128894269249,
+    "p_onesided": 0.005
+  },
+  "relMAE_base_h2": 0.7216852026311348,
+  "relMAE_base_h3": 0.7684000595221088
+}

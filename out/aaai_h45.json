@@ -1,0 +1,14 @@
+{
+  "relMAE_chronos_h4": 0.8663,
+  "relMAE_chronos_base_h4": 0.8175,
+  "relMAE_naive_h4": 0.8276,
+  "relMAE_ses_h4": 0.7865,
+  "relMAE_gbm_h4": 0.6881,
+  "n_h4": 3780,
+  "relMAE_chronos_h5": 0.9068,
+  "relMAE_chronos_base_h5": 0.8674,
+  "relMAE_naive_h5": 0.8632,
+  "relMAE_ses_h5": 0.8103,
+  "relMAE_gbm_h5": 0.6901,
+  "n_h5": 3717
+}

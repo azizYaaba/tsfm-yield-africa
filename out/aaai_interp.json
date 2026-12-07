@@ -1,0 +1,17 @@
+{
+  "gap_points": 1425,
+  "all_chronos_base_interp": 0.6581,
+  "all_chronos_base_nan": 0.6606,
+  "all_theta_obs": 0.6787,
+  "all_theta_interp": 0.6757,
+  "all_ses_obs": 0.6888,
+  "all_ses_interp": 0.6837,
+  "gap_subset_chronos_base_interp": 0.5718,
+  "gap_subset_chronos_base_nan": 0.5769,
+  "gap_subset_theta_obs": 0.5814,
+  "gap_subset_theta_interp": 0.5751,
+  "gap_subset_ses_obs": 0.5894,
+  "gap_subset_ses_interp": 0.5787,
+  "p_base_nan_vs_theta_obs": 0.028,
+  "p_base_nan_worse_than_base_interp": 0.7435
+}

@@ -1,0 +1,8 @@
+{
+  "relMAE_bolt_ft": 0.6527,
+  "relCRPS_bolt_ft": 0.6792,
+  "p_bolt_ft_vs_chronos": 0.0,
+  "p_bolt_ft_vs_chronos_base": 0.0,
+  "p_bolt_ft_vs_theta": 0.0,
+  "p_bolt_ft_vs_gbm": 0.0
+}

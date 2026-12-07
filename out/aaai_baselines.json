@@ -1,0 +1,23 @@
+{
+  "relMAE_autoets": 0.7041,
+  "relMAE_autoarima": 0.7201,
+  "relMAE_autotheta": 0.7066,
+  "gbm_tuned_config": {
+    "learning_rate": 0.03,
+    "max_iter": 300,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 20
+  },
+  "gbm_val_mae_best_vs_default": [
+    0.2447,
+    0.2463
+  ],
+  "relMAE_gbm_tuned": 0.6879,
+  "strongest_specialized": "theta",
+  "p_chronos_base_vs_theta": 0.0092,
+  "p_chronos_base_vs_gbm_tuned": 0.1095,
+  "p_moirai2_small_vs_theta": 0.0019,
+  "p_moirai2_small_vs_gbm_tuned": 0.0604,
+  "p_timesfm25_vs_theta": 0.004,
+  "p_timesfm25_vs_gbm_tuned": 0.0626
+}

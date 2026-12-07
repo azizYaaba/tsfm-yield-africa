@@ -1,0 +1,18 @@
+# Python 3.12. Versions used for the paper.
+numpy==1.26.4
+pandas==3.0.3
+pyarrow==20.0.0
+scipy==1.11.4
+scikit-learn==1.7.1
+statsmodels==0.14.6
+statsforecast==2.0.1
+matplotlib==3.11.0
+torch==2.4.1
+chronos-forecasting==2.3.0
+uni2ts==2.0.0
+timesfm==2.0.2
+gluonts==0.14.4
+lightgbm==4.6.0
+# Separate environments (dependency conflicts with the list above):
+#   fine-tuning (exp_aaai_finetune.py):   autogluon.timeseries==1.4.0
+#   TabPFN (analysis/exp_tabpfn.py, analysis/exp_eo_prev.py tabpfn):   tabpfn==10.3.0

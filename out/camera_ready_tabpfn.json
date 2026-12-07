@@ -1,0 +1,10 @@
+{
+ "version": "TabPFN-2 (ModelVersion.V2), tabpfn 10.3.0, defaults",
+ "device": "mps",
+ "relMAE_tabpfn": 0.664380742459273,
+ "n_train_tabpfn": 24038,
+ "relMAE_tabpfn_eo_L0": 0.632085743689603,
+ "n_train_tabpfn_eo_L0": 24038,
+ "relMAE_tabpfn_eo_L3": 0.6318748050145204,
+ "n_train_tabpfn_eo_L3": 24038
+}

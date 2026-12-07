@@ -1,0 +1,8 @@
+{
+  "relMAE_deepar": 0.7951,
+  "relCRPS_deepar": 0.8048,
+  "p_deepar_vs_theta": 1.0,
+  "p_deepar_vs_gbm": 1.0,
+  "p_deepar_vs_chronos_base": 1.0,
+  "p_base_vs_deepar": 0.0
+}

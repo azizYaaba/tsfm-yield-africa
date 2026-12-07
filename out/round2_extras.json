@@ -1,0 +1,196 @@
+{
+  "contexts_with_interior_gaps": 1425,
+  "gap_fraction": 0.3432,
+  "badyear_base_rate_raw": 0.2184489402697495,
+  "badyear_base_rate_detrended": 0.3143063583815029,
+  "clipfrac_ses": 0.3389,
+  "AUCraw05_ses": 0.7272,
+  "AUCraw00_ses": 0.7272,
+  "AUCdetrended_ses": 0.7015,
+  "clipfrac_gbm": 0.4542,
+  "AUCraw05_gbm": 0.7202,
+  "AUCraw00_gbm": 0.7202,
+  "AUCdetrended_gbm": 0.7264,
+  "clipfrac_chronos": 0.2936,
+  "AUCraw05_chronos": 0.7388,
+  "AUCraw00_chronos": 0.7388,
+  "AUCdetrended_chronos": 0.7321,
+  "clipfrac_chronos_base": 0.3201,
+  "AUCraw05_chronos_base": 0.7417,
+  "AUCraw00_chronos_base": 0.7417,
+  "AUCdetrended_chronos_base": 0.7381,
+  "clipfrac_chronos2": 0.3114,
+  "AUCraw05_chronos2": 0.7398,
+  "AUCraw00_chronos2": 0.7398,
+  "AUCdetrended_chronos2": 0.735,
+  "clipfrac_moirai2_small": 0.4928,
+  "AUCraw05_moirai2_small": 0.7118,
+  "AUCraw00_moirai2_small": 0.7118,
+  "AUCdetrended_moirai2_small": 0.7167,
+  "clipfrac_timesfm25": 0.3271,
+  "AUCraw05_timesfm25": 0.7381,
+  "AUCraw00_timesfm25": 0.7381,
+  "AUCdetrended_timesfm25": 0.7276,
+  "AUCdiff_base_vs_ses_raw": {
+    "lo": 0.0006,
+    "hi": 0.0295,
+    "p_onesided": 0.022
+  },
+  "AUCdiff_base_vs_ses_detrended": {
+    "lo": 0.0241,
+    "hi": 0.0501,
+    "p_onesided": 0.0
+  },
+  "AUCdiff_base_vs_gbm_raw": {
+    "lo": 0.0065,
+    "hi": 0.0378,
+    "p_onesided": 0.0025
+  },
+  "AUCdiff_base_vs_gbm_detrended": {
+    "lo": -0.0009,
+    "hi": 0.0244,
+    "p_onesided": 0.035
+  },
+  "relMAE_combo": 0.6836,
+  "family_vs_gbm": {
+    "chronos_base": {
+      "one_sided_20k": 0.0369,
+      "two_sided_20k": 0.0738,
+      "two_way": 0.0272,
+      "holm4_one_sided": 0.0738
+    },
+    "chronos2": {
+      "one_sided_20k": 0.1462,
+      "two_sided_20k": 0.2924,
+      "two_way": 0.0447,
+      "holm4_one_sided": 0.1462
+    },
+    "moirai2_small": {
+      "one_sided_20k": 0.0154,
+      "two_sided_20k": 0.0307,
+      "two_way": 0.0312,
+      "holm4_one_sided": 0.0616
+    },
+    "timesfm25": {
+      "one_sided_20k": 0.0178,
+      "two_sided_20k": 0.0356,
+      "two_way": 0.0283,
+      "holm4_one_sided": 0.0616
+    }
+  },
+  "p_series_base_vs_combo": 0.0041,
+  "relMAE_check_combo_vs": {
+    "combo": 0.6836,
+    "theta": 0.6787,
+    "chronos_base": 0.6581
+  },
+  "year_signs_chronos_base_vs_gbm": "5/6 years negative",
+  "year_signs_chronos2_vs_gbm": "5/6 years negative",
+  "year_signs_moirai2_small_vs_gbm": "5/6 years negative",
+  "year_signs_timesfm25_vs_gbm": "5/6 years negative",
+  "mase_dropped_points": 2,
+  "MASEseries_theta": 1.0819,
+  "MASEseries_ses": 1.0907,
+  "MASEseries_gbm": 1.0817,
+  "MASEseries_combo": 1.0871,
+  "MASEseries_chronos": 1.0911,
+  "MASEseries_chronos_base": 1.0592,
+  "MASEseries_moirai2_small": 1.0754,
+  "MASEseries_timesfm25": 1.0754,
+  "MASEseries_chronos2": 1.0774,
+  "per_country": {
+    "Benin": {
+      "n": 658,
+      "base": 0.836,
+      "theta": 0.933,
+      "gbm": 0.849
+    },
+    "Burkina Faso": {
+      "n": 625,
+      "base": 0.949,
+      "theta": 1.006,
+      "gbm": 0.982
+    },
+    "Ethiopia": {
+      "n": 390,
+      "base": 0.329,
+      "theta": 0.327,
+      "gbm": 0.378
+    },
+    "Ghana": {
+      "n": 116,
+      "base": 0.571,
+      "theta": 0.53,
+      "gbm": 0.502
+    },
+    "Kenya": {
+      "n": 400,
+      "base": 1.04,
+      "theta": 1.056,
+      "gbm": 0.98
+    },
+    "Lesotho": {
+      "n": 84,
+      "base": 1.039,
+      "theta": 1.103,
+      "gbm": 1.039
+    },
+    "Malawi": {
+      "n": 121,
+      "base": 0.748,
+      "theta": 0.656,
+      "gbm": 0.727
+    },
+    "Mali": {
+      "n": 80,
+      "base": 0.895,
+      "theta": 1.147,
+      "gbm": 1.017
+    },
+    "Mozambique": {
+      "n": 117,
+      "base": 0.799,
+      "theta": 0.989,
+      "gbm": 0.904
+    },
+    "Niger": {
+      "n": 7,
+      "base": 1.189,
+      "theta": 1.35,
+      "gbm": 1.175
+    },
+    "Nigeria": {
+      "n": 390,
+      "base": 0.27,
+      "theta": 0.261,
+      "gbm": 0.305
+    },
+    "Somalia": {
+      "n": 770,
+      "base": 0.923,
+      "theta": 0.932,
+      "gbm": 0.925
+    },
+    "South Africa": {
+      "n": 90,
+      "base": 0.559,
+      "theta": 0.532,
+      "gbm": 0.842
+    },
+    "Sudan": {
+      "n": 184,
+      "base": 0.919,
+      "theta": 1.023,
+      "gbm": 0.973
+    },
+    "Zimbabwe": {
+      "n": 120,
+      "base": 1.035,
+      "theta": 1.034,
+      "gbm": 1.075
+    }
+  },
+  "base_beats_theta_countries": 9,
+  "base_beats_gbm_countries": 10,
+  "n_countries": 15
+}

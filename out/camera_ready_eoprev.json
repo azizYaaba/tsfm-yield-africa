@@ -1,0 +1,193 @@
+{
+ "n": 4152,
+ "share_last_bad": 0.20279383429672446,
+ "share_has_prev": 0.9373795761078998,
+ "pooled": {
+  "gbm_eoprev": {
+   "relMAE": 0.6841689042241517,
+   "base": "gbm",
+   "relMAE_base": 0.6928037644322419,
+   "RMSE": 0.3889121234603823,
+   "RMSE_base": 0.40282128268868317,
+   "p_better": 0.24555,
+   "p_worse": 0.75445,
+   "p_vs_chronos_base": 0.9512,
+   "p_chronos_base_better": 0.0488,
+   "p_vs_bolt_ft": 0.9998,
+   "p_bolt_ft_better": 0.0002
+  },
+  "tabpfn_eoprev": {
+   "relMAE": 0.6645406792964104,
+   "base": "tabpfn",
+   "relMAE_base": 0.664380742459273,
+   "RMSE": 0.4011557674052474,
+   "RMSE_base": 0.3997145111980664,
+   "p_better": 0.66925,
+   "p_worse": 0.33075,
+   "p_vs_chronos_base": 0.12865,
+   "p_chronos_base_better": 0.87135,
+   "p_vs_bolt_ft": 0.6351,
+   "p_bolt_ft_better": 0.3649
+  },
+  "chronos2_past": {
+   "relMAE": 0.6647792560551773,
+   "base": "chronos2",
+   "relMAE_base": 0.6638632377911772,
+   "RMSE": 0.3957292787197818,
+   "RMSE_base": 0.395757409720169,
+   "p_better": 0.6875,
+   "p_worse": 0.3125
+  },
+  "chronos2_lag": {
+   "relMAE": 0.6896917584349601,
+   "base": "chronos2",
+   "relMAE_base": 0.6638632377911772,
+   "RMSE": 0.40436523221698045,
+   "RMSE_base": 0.395757409720169,
+   "p_better": 1.0,
+   "p_worse": 0.0
+  }
+ },
+ "region": {
+  "East": {
+   "n": 1560,
+   "gbm_eoprev": {
+    "relMAE": 0.610911063854838,
+    "relMAE_base": 0.6163286326215202,
+    "p_better": 0.32465
+   },
+   "tabpfn_eoprev": {
+    "relMAE": 0.5756172937548325,
+    "relMAE_base": 0.5719620821467883,
+    "p_better": 0.94145
+   },
+   "chronos2_past": {
+    "relMAE": 0.6141830935602469,
+    "relMAE_base": 0.6087794079320555,
+    "p_better": 0.9843
+   },
+   "chronos2_lag": {
+    "relMAE": 0.637727555293194,
+    "relMAE_base": 0.6087794079320555,
+    "p_better": 0.99985
+   }
+  },
+  "Southern": {
+   "n": 532,
+   "gbm_eoprev": {
+    "relMAE": 0.829983166613905,
+    "relMAE_base": 0.877472841280222,
+    "p_better": 0.2634
+   },
+   "tabpfn_eoprev": {
+    "relMAE": 0.8513228320613865,
+    "relMAE_base": 0.8542947599130915,
+    "p_better": 0.18255
+   },
+   "chronos2_past": {
+    "relMAE": 0.7465628465655434,
+    "relMAE_base": 0.7494878848507558,
+    "p_better": 0.0936
+   },
+   "chronos2_lag": {
+    "relMAE": 0.7484028472629676,
+    "relMAE_base": 0.7494878848507558,
+    "p_better": 0.20805
+   }
+  },
+  "Sudan": {
+   "n": 184,
+   "gbm_eoprev": {
+    "relMAE": 0.9487922173754498,
+    "relMAE_base": 0.972892270188818,
+    "p_better": 0.26175
+   },
+   "tabpfn_eoprev": {
+    "relMAE": 0.9382359290777618,
+    "relMAE_base": 0.9362580303784568,
+    "p_better": 0.29365
+   },
+   "chronos2_past": {
+    "relMAE": 0.9124504715085318,
+    "relMAE_base": 0.9400152908505905,
+    "p_better": 0.0035
+   },
+   "chronos2_lag": {
+    "relMAE": 0.9277944438409432,
+    "relMAE_base": 0.9400152908505905,
+    "p_better": 0.20325
+   }
+  },
+  "West": {
+   "n": 1876,
+   "gbm_eoprev": {
+    "relMAE": 0.6990024659432215,
+    "relMAE_base": 0.6931492677343496,
+    "p_better": 0.74785
+   },
+   "tabpfn_eoprev": {
+    "relMAE": 0.6836084918194518,
+    "relMAE_base": 0.6875585750686612,
+    "p_better": 0.0437
+   },
+   "chronos2_past": {
+    "relMAE": 0.6760888604408546,
+    "relMAE_base": 0.6769682777043692,
+    "p_better": 0.2638
+   },
+   "chronos2_lag": {
+    "relMAE": 0.7146373290925331,
+    "relMAE_base": 0.6769682777043692,
+    "p_better": 1.0
+   }
+  }
+ },
+ "last_bad": {
+  "after_bad_year": {
+   "n": 842,
+   "gbm_eoprev": {
+    "relMAE": 0.8440299396582976,
+    "relMAE_base": 0.8209930674513608,
+    "p_better": 0.977
+   },
+   "tabpfn_eoprev": {
+    "relMAE": 0.7886917099621448,
+    "relMAE_base": 0.7916501684552539,
+    "p_better": 0.1421
+   },
+   "chronos2_past": {
+    "relMAE": 0.8244929890036774,
+    "relMAE_base": 0.811868965084876,
+    "p_better": 0.03645
+   },
+   "chronos2_lag": {
+    "relMAE": 0.8446810092530781,
+    "relMAE_base": 0.811868965084876,
+    "p_better": 0.55925
+   }
+  },
+  "after_normal_year": {
+   "n": 3310,
+   "gbm_eoprev": {
+    "relMAE": 0.6557202904459242,
+    "relMAE_base": 0.6699914014184081,
+    "p_better": 0.1051
+   },
+   "tabpfn_eoprev": {
+    "relMAE": 0.6424469607615187,
+    "relMAE_base": 0.6417320792868901,
+    "p_better": 0.6641
+   },
+   "chronos2_past": {
+    "relMAE": 0.6363568559913259,
+    "relMAE_base": 0.6375243756581429,
+    "p_better": 0.6375
+   },
+   "chronos2_lag": {
+    "relMAE": 0.6621101196426992,
+    "relMAE_base": 0.6375243756581429,
+    "p_better": 0.99655
+   }
+  }
+ }
+}

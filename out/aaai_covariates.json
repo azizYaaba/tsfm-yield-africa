@@ -1,0 +1,18 @@
+{
+  "relMAE_gbm_eo_L3": 0.6583,
+  "relMAE_gbm_eo_L2": 0.6611,
+  "relMAE_gbm_eo_L1": 0.6572,
+  "relMAE_gbm_eo_L0": 0.6565,
+  "relMAE_chronos2_cov_L3": 0.6937,
+  "p_chronos2_cov_L3_vs_gbm_eo": 1.0,
+  "p_chronos2_cov_L3_vs_chronos2_univ": 1.0,
+  "relMAE_chronos2_cov_L2": 0.6813,
+  "p_chronos2_cov_L2_vs_gbm_eo": 0.999,
+  "p_chronos2_cov_L2_vs_chronos2_univ": 0.9765,
+  "relMAE_chronos2_cov_L1": 0.6797,
+  "p_chronos2_cov_L1_vs_gbm_eo": 0.9995,
+  "p_chronos2_cov_L1_vs_chronos2_univ": 0.9835,
+  "relMAE_chronos2_cov_L0": 0.6754,
+  "p_chronos2_cov_L0_vs_gbm_eo": 0.9995,
+  "p_chronos2_cov_L0_vs_chronos2_univ": 0.9055
+}
