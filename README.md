@@ -4,7 +4,7 @@ Code, data, per-point predictions and analyses for the paper
 
 > A. A. Bonkoungou, A. K. Kaboré, J. Klein, T. F. Bissyandé.
 > *Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa.*
-> AAAI-27, Special Track on AI for Social Impact.
+> AAAI-27.
 
 We benchmark zero-shot time-series foundation models (TSFMs) against local, global and tabular
 baselines on **1,104 subnational maize, sorghum and millet yield series from 15 countries**
@@ -119,7 +119,7 @@ MIT License (see `LICENSE`).
 @inproceedings{bonkoungou2027tsfm,
   title     = {Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa},
   author    = {Bonkoungou, Abdoul Aziz and Kabor{\'e}, Abdoul Kader and Klein, Jacques and Bissyand{\'e}, Tegawend{\'e} F.},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (Special Track on AI for Social Impact)},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
   year      = {2027}
 }
 ```
